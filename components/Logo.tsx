@@ -1,0 +1,7 @@
+export default function Logo() {
+  return (
+    <h1 className="text-3xl font-extrabold bg-gradient-to-r from-red-500 to-orange-500 bg-clip-text text-transparent tracking-tight drop-shadow-sm">
+      RemindMe
+    </h1>
+  );
+}
